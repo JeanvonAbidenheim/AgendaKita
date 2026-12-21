@@ -1,7 +1,7 @@
 // Ganti dengan config dari Firebase Console > Project settings > Your apps (Web)
 export const firebaseConfig = {
-  apiKey: "ISI_API_KEY",
-  authDomain: "ISI_PROJECT_ID.firebaseapp.com",
-  projectId: "ISI_PROJECT_ID",
-  appId: "ISI_APP_ID"
+  apiKey: "AIzaSyDa5I4vEPglkEiazm9AGJJRSmJl9RoHo64",
+  authDomain: "palem-cinde.firebaseapp.com",
+  projectId: "palem-cinde",
+  appId: "1:666453563630:web:48e16f8e90164b4c55fbff"
 };

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda Berdua</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Agenda Berdua</h1>
+
+  <form id="loginForm" class="box" hidden>
+    <label>Username <input id="username" autocomplete="username" required></label>
+    <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+    <button>Masuk</button>
+  </form>
+
+  <section id="app" hidden>
+    <div class="bar">
+      <span id="who"></span>
+      <button id="logout" class="plain">Keluar</button>
+    </div>
+    <div class="bar">
+      <button id="prev" class="plain" aria-label="Hari sebelumnya">‹</button>
+      <input id="date" type="date" aria-label="Tanggal">
+      <button id="next" class="plain" aria-label="Hari berikutnya">›</button>
+    </div>
+    <form id="addForm" class="add">
+      <input id="time" type="time" aria-label="Jam" required>
+      <input id="text" placeholder="Tulis agendamu" maxlength="300" aria-label="Agenda" required>
+      <button id="save">Tambah</button>
+    </form>
+    <div id="columns" class="columns"></div>
+  </section>
+
+  <p id="msg" role="alert"></p>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

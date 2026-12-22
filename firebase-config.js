@@ -4,4 +4,5 @@ export const firebaseConfig = {
   authDomain: "palem-cinde.firebaseapp.com",
   projectId: "palem-cinde",
   appId: "1:666453563630:web:48e16f8e90164b4c55fbff"
+  appCheckSiteKey: "" // isi dengan reCAPTCHA v3 site key dari Firebase App Check (lihat README.md)
 };

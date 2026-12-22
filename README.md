@@ -1,5 +1,5 @@
-# Agenda Berdua
-Agenda harian untuk zavi dan ryuga. Keduanya bisa saling membaca, tetapi hanya bisa mengubah agenda sendiri.
+# SemarAya
+SemarAya untuk zavi dan ryuga. Keduanya bisa saling membaca, tetapi hanya bisa mengubah agenda sendiri.
 
 ## 1. Firebase
 1. Buat project di https://console.firebase.google.com

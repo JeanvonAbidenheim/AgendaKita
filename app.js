@@ -1,15 +1,11 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import { getAuth, setPersistence, browserSessionPersistence, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import { getFirestore, collection, addDoc, updateDoc, deleteDoc, doc, query, where, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-import { initializeAppCheck, ReCaptchaV3Provider } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check.js";
 import { firebaseConfig } from "./firebase-config.js";
 
 const USERS = ["zavi", "ryuga"];
 const DOMAIN = "@agenda.local";
 const app = initializeApp(firebaseConfig);
-if (firebaseConfig.appCheckSiteKey) {
-  initializeAppCheck(app, { provider: new ReCaptchaV3Provider(firebaseConfig.appCheckSiteKey), isTokenAutoRefreshEnabled: true });
-}
 const auth = getAuth(app);
 const db = getFirestore(app);
 const $ = id => document.getElementById(id);
@@ -23,7 +19,6 @@ $("loginForm").onsubmit = async e => {
   e.preventDefault();
   $("msg").textContent = "";
   try {
-    await setPersistence(auth, browserSessionPersistence);
     await signInWithEmailAndPassword(auth, $("username").value.trim().toLowerCase() + DOMAIN, $("password").value);
     e.target.reset();
   } catch (err) {
